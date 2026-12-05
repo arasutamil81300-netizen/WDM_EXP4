@@ -1,5 +1,5 @@
 ### EX-04: Implementation of Cluster and Visitor Segmentation for Navigation patterns
-### DATE: 22-09-2025
+### DATE: 02-11-2026
 ### AIM: To implement Cluster and Visitor Segmentation for Navigation patterns in Python.
 ### Description:
 <div align= "justify">Cluster visitor segmentation refers to the process of grouping or categorizing visitors to a website, 
